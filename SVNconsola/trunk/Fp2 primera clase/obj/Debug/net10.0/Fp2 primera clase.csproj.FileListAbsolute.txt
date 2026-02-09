@@ -1,0 +1,14 @@
+C:\Users\herme\Desktop\Repos\SVNconsola\trunk\Fp2 primera clase\bin\Debug\net10.0\Fp2 primera clase.exe
+C:\Users\herme\Desktop\Repos\SVNconsola\trunk\Fp2 primera clase\bin\Debug\net10.0\Fp2 primera clase.deps.json
+C:\Users\herme\Desktop\Repos\SVNconsola\trunk\Fp2 primera clase\bin\Debug\net10.0\Fp2 primera clase.runtimeconfig.json
+C:\Users\herme\Desktop\Repos\SVNconsola\trunk\Fp2 primera clase\bin\Debug\net10.0\Fp2 primera clase.dll
+C:\Users\herme\Desktop\Repos\SVNconsola\trunk\Fp2 primera clase\bin\Debug\net10.0\Fp2 primera clase.pdb
+C:\Users\herme\Desktop\Repos\SVNconsola\trunk\Fp2 primera clase\obj\Debug\net10.0\Fp2 primera clase.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\herme\Desktop\Repos\SVNconsola\trunk\Fp2 primera clase\obj\Debug\net10.0\Fp2 primera clase.AssemblyInfoInputs.cache
+C:\Users\herme\Desktop\Repos\SVNconsola\trunk\Fp2 primera clase\obj\Debug\net10.0\Fp2 primera clase.AssemblyInfo.cs
+C:\Users\herme\Desktop\Repos\SVNconsola\trunk\Fp2 primera clase\obj\Debug\net10.0\Fp2 primera clase.csproj.CoreCompileInputs.cache
+C:\Users\herme\Desktop\Repos\SVNconsola\trunk\Fp2 primera clase\obj\Debug\net10.0\Fp2 primera clase.dll
+C:\Users\herme\Desktop\Repos\SVNconsola\trunk\Fp2 primera clase\obj\Debug\net10.0\refint\Fp2 primera clase.dll
+C:\Users\herme\Desktop\Repos\SVNconsola\trunk\Fp2 primera clase\obj\Debug\net10.0\Fp2 primera clase.pdb
+C:\Users\herme\Desktop\Repos\SVNconsola\trunk\Fp2 primera clase\obj\Debug\net10.0\Fp2 primera clase.genruntimeconfig.cache
+C:\Users\herme\Desktop\Repos\SVNconsola\trunk\Fp2 primera clase\obj\Debug\net10.0\ref\Fp2 primera clase.dll
